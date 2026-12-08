@@ -64,8 +64,6 @@ weakness:    starting a new project before finishing the last one
 
 <div align="center">
 
-**🌱 Always learning · 🧱 Always building · 🎲 Always one more side quest**
-
 <img src="https://komarev.com/ghpvc/?username=zackeryhuebner&color=3fb950&style=flat-square&label=Trainers+who+visited" alt="Profile views" />
 
 </div>
