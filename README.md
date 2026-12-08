@@ -5,7 +5,7 @@
 # Hey, I'm Zackery 👋
 
 <a href="https://github.com/zackeryhuebner">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=3FB950&center=true&vCenter=true&width=520&lines=Put+a+Bird+on+it+!;WhWhere+young+people+go+to+retire,+Portlandia;What+a+journal+should+be+is+a+document+of+misery" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=3FB950&center=true&vCenter=true&width=520&lines=Put+a+Bird+on+it+!;WhWhere+young+people+go+to+retire,+Portlandia" alt="Typing SVG" />
 </a>
 
 *Dev who lives in PNW*
@@ -18,8 +18,8 @@
 
 ```yaml
 name:        Zackery Huebner
-class:       Builder / Worldsmith
-region:      Oregon, PNW 🌲
+class:       Builder 
+region:      Oregon, Portland 🌲
 main_quest:  Applied learning Scientist
 side_quests: [3DS homebrew, game dev, worldbuilding, an app where friendships grow into forests]
 skill_tree:
