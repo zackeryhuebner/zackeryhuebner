@@ -5,7 +5,7 @@
 # Hey, I'm Zackery 👋
 
 <a href="https://github.com/zackeryhuebner">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=3FB950&center=true&vCenter=true&width=520&lines=Porting+things+to+a+3DS+for+fun;Building+worlds+one+commit+at+a+time;Serperior+main+%F0%9F%8C%BF;Leveling+up+toward+SDE" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=3FB950&center=true&vCenter=true&width=520&lines=Put+a+Bird+on+it+!;Where+young+people+go+to+retire,+Portlandia;Serperior+main+%F0%9F%8C%BF;He+killed+himself" alt="Typing SVG" />
 </a>
 
 *Dev who lives in PNW*
