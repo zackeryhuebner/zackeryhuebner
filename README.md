@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="banner.png" width="100%" alt="Pacific Northwest forest" />
+
 # Hey, I'm Zackery 👋
 
 <a href="https://github.com/zackeryhuebner">
@@ -43,18 +45,16 @@ weakness:    starting a new project before finishing the last one
 
 ### ✨ Fun facts
 
--  My oldest codebase is a spiral notebook. Faelynaryn has gods, bloodlines, and a floating kingdom. It's been in development since grade school.
--  If it has a screen and Wi-Fi, I've probably wondered whether I can make it run something it shouldn't. (Current suspects: a 3DS and a pair of smart glasses.)
-- Competitive Pokémon player (Gen 9 National Dex). I'll talk team comps with anyone.
+- 🗒️ My oldest codebase is a spiral notebook. Faelynaryn has gods, bloodlines, and a floating kingdom. It's been in development since grade school.
+- 📟 If it has a screen and Wi-Fi, I've probably wondered whether I can make it run something it shouldn't. (Current suspects: a 3DS and a pair of smart glasses.)
+- 🌍 I've played god in WorldBox long enough to need a dedicated history timeline.
+- ⚡ Competitive Pokémon player (Gen 9 National Dex). I'll talk team comps with anyone.
 
 ---
 
 ### 📊 Stats
 
 <div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=zackeryhuebner&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=zackeryhuebner&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
 
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=zackeryhuebner&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 
@@ -63,6 +63,7 @@ weakness:    starting a new project before finishing the last one
 ---
 
 <div align="center">
+
 
 <img src="https://komarev.com/ghpvc/?username=zackeryhuebner&color=3fb950&style=flat-square&label=Trainers+who+visited" alt="Profile views" />
 
