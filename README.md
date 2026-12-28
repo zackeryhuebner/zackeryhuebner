@@ -18,14 +18,14 @@
 
 ```yaml
 name:        Zackery Huebner
-class:       Builder 
+class:       Cringe Master 
 region:      Oregon, Portland 🌲
 main_quest:  Applied learning Scientist
 side_quests: [3DS homebrew, game dev, worldbuilding, an app where friendships grow into forests]
 skill_tree:
   unlocked:  [Java, Python, HTML/CSS, JavaScript]
   leveling:  [C/C++ for 3DS homebrew, TypeScript, three.js, machine learning, swift]
-party_lead:  Serperior — yes, he always uses Glare
+party_lead:  Serperior
 weakness:    starting a new project before finishing the last one
 ```
 
@@ -44,8 +44,8 @@ weakness:    starting a new project before finishing the last one
 ### ✨ Fun facts
 
 - 🗒️ My oldest codebase is a spiral notebook. Faelynaryn has gods, bloodlines, and a floating kingdom. It's been in development since grade school.
-- 📟 If it has a screen and Wi-Fi, I've probably wondered whether I can make it run something it shouldn't. (Current suspects: a 3DS and a pair of smart glasses.)
-- 🌍 I've played god in WorldBox long enough to need a dedicated history timeline.
+- 🛹 I skateboard, or used to.
+- 🌍 CK3 is one of the best games ever, using the AGOT+ Mod,  of course
 - ⚡ Competitive Pokémon player (Gen 9 National Dex). I'll talk team comps with anyone.
 
 ---
