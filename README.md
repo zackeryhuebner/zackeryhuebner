@@ -24,7 +24,7 @@ main_quest:  Applied learning Scientist
 side_quests: [3DS homebrew, game dev, worldbuilding, an app where friendships grow into forests]
 skill_tree:
   unlocked:  [Java, Python, HTML/CSS, JavaScript]
-  leveling:  [C/C++ for 3DS homebrew, TypeScript, three.js, machine learning]
+  leveling:  [C/C++ for 3DS homebrew, TypeScript, three.js, machine learning, swift]
 party_lead:  Serperior — yes, he always uses Glare
 weakness:    starting a new project before finishing the last one
 ```
@@ -35,11 +35,9 @@ weakness:    starting a new project before finishing the last one
 
 | Project | What it is | Status |
 |---|---|---|
-|  **PMSD3ds** | Pokémon Showdown, running on a real (hacked) Nintendo 3DS | v1.0 shipped · public release soon™ |
-|  **Pokémon TCG for 3DS** | A homebrew TCG app for practicing vs. the CPU — Base Set through the EX era | 🔨 Just started |
+|  **PMSD3ds** | Pokémon Showdown, running on a real (hacked) Nintendo 3DS | v1.0 shipped|
 |  **Root** | A social app where every friend you make is a tree, and your connections grow into a forest | 📐 Designing |
-|  **Journey Through Aelvarre** | A browser RPG set in Faelynaryn, a fantasy world I started in a notebook in elementary school | ⚔️ Building in chapters |
-|  **Closettopia Codex** | A living, interactive history of a WorldBox world based on my friend group | 🏰 Kingdoms rising |
+|  **Ledge- Notch app* | Customizable Notch app | 🤖 first version public now|
 
 ---
 
