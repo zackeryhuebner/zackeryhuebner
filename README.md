@@ -37,7 +37,7 @@ weakness:    starting a new project before finishing the last one
 |---|---|---|
 |  **PMSD3ds** | Pokémon Showdown, running on a real (hacked) Nintendo 3DS | v1.0 shipped|
 |  **Root** | A social app where every friend you make is a tree, and your connections grow into a forest | 📐 Designing |
-|  **Ledge- Notch app* | Customizable Notch app | 🤖 first version public now|
+|  **Ledge- Notch app** | Customizable Notch app | 🤖 first version public now|
 
 ---
 
